@@ -160,7 +160,7 @@ canvas#particles{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;po
 <div class="tourney-title">THE SITE IS LIVE<br><span>JOIN THE BETA</span></div>
 <div class="tourney-sub">Be first on the future of competitive gaming.</div>
 <div class="tourney-note">Create your account and start playing head-to-head right now. No tournament required.</div>
-<a class="tourney-cta" href="https://app.bulldoggx.com">Join the Beta</a>
+<a class="tourney-cta" href="/?join=1">Join the Beta</a>
 <div class="tourney-fine">Beta runs on test USDC with no cash value. Paid play launches soon.</div>
 </div>
 <!-- ===== BulldogGX demo phone section (start) ===== -->
@@ -440,7 +440,7 @@ revealEls.forEach(el=>revealObs.observe(el));
 // object API that had been 404ing since ~Aug 5 2026; because the old code
 // fired .catch(()=>{}) and then showed success unconditionally, every address
 // was dropped in silence for three weeks. Success is now shown ONLY on a 2xx.
-const WAITLIST_ENDPOINT='https://app.bulldoggx.com/api/waitlist';
+const WAITLIST_ENDPOINT='/api/waitlist';
 
 // phone is optional; when omitted JSON.stringify drops the key entirely, so
 // the hero form's request body is byte-for-byte what it was before.
@@ -499,8 +499,8 @@ if(btn){btn.disabled=false;btn.textContent='GET EARLY ACCESS'}
 }
 </script>
 <script>
-/* Visit counter: one anonymous beacon per page view to app.bulldoggx.com/api/track (no cookies, no IP stored). */
-(function(){try{var q=new URLSearchParams(location.search);var b=JSON.stringify({site:'landing',path:location.pathname,ref:q.get('ref')||q.get('utm_source')||'',referrer:document.referrer||''});var u='https://app.bulldoggx.com/api/track';if(navigator.sendBeacon){navigator.sendBeacon(u,b)}else{fetch(u,{method:'POST',body:b,keepalive:true,mode:'no-cors'})}}catch(e){}})();
+/* Visit counter: one anonymous beacon per page view to /api/track on bulldoggx.com (no cookies, no IP stored). */
+(function(){try{var q=new URLSearchParams(location.search);var b=JSON.stringify({site:'landing',path:location.pathname,ref:q.get('ref')||q.get('utm_source')||'',referrer:document.referrer||''});var u='/api/track';if(navigator.sendBeacon){navigator.sendBeacon(u,b)}else{fetch(u,{method:'POST',body:b,keepalive:true,mode:'no-cors'})}}catch(e){}})();
 </script>
 </body>
 </html>

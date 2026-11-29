@@ -3,7 +3,25 @@
   "outputDirectory": ".",
   "framework": null,
   "redirects": [
-    { "source": "/verification", "destination": "/recording-notice", "permanent": true },
-    { "source": "/verification/", "destination": "/recording-notice", "permanent": true }
+    {
+      "source": "/verification",
+      "destination": "/recording-notice",
+      "permanent": true
+    },
+    {
+      "source": "/verification/",
+      "destination": "/recording-notice",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/about",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/about/",
+      "destination": "/index.html"
+    }
   ]
 }
